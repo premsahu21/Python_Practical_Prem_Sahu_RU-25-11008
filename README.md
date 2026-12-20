@@ -1,9 +1,15 @@
 # Python Practical Assignment
 
-**Name:** Prem Sahu
-**Roll No:** RU-25-11008
+Student Details
+Name: Prem Sahu
+ERP Number: RU-25-11008
+Programme: B.Tech Computer Science and Engineering AIML
+Semester: 3rd Semester
+University: Rungta International Skills University
+Subject: Python Programming
 
-| Unit | Questions Attempted |
+Questions Attempted
+
 |------|---------------------|
 | Unit 1 | 1.1, 1.2 |
 | Unit 2 | 2.1, 2.2 |
